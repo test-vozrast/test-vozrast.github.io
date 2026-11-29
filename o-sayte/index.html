@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+		<title>О сайте test-vozrast.github.io: кто делает тест и как он работает</title>
+		<meta name="description" content="О проекте test-vozrast.github.io: кто автор, как устроен алгоритм, откуда взяты даты в вопросах и почему результат нельзя считать паспортным возрастом." />
+		<link rel="canonical" href="https://test-vozrast.github.io/o-sayte/" />
+		<meta name="robots" content="index,follow,max-image-preview:large" />
+		<meta name="theme-color" content="#eef0fb" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#110f1f" media="(prefers-color-scheme: dark)" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="stylesheet" href="/style.css" />
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="ru_RU" />
+		<meta property="og:site_name" content="Я знаю твой возраст" />
+		<meta property="og:title" content="О сайте test-vozrast.github.io: кто делает тест и как он работает" />
+		<meta property="og:description" content="О проекте «Я знаю твой возраст»: кто автор, как устроен алгоритм, откуда взяты даты в вопросах и почему результат нельзя считать паспортным возрастом." />
+		<meta property="og:url" content="https://test-vozrast.github.io/o-sayte/" />
+		<meta property="og:image" content="https://test-vozrast.github.io/og.png" />
+
+		<script>
+			try{var t=localStorage.getItem("va_theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}
+		</script>
+		<script type="application/ld+json">
+			{"@context":"https://schema.org","@type":"AboutPage","name":"О сайте «Я знаю твой возраст»","url":"https://test-vozrast.github.io/o-sayte/","inLanguage":"ru","dateModified":"2026-11-29","isPartOf":{"@type":"WebSite","name":"Я знаю твой возраст","url":"https://test-vozrast.github.io/"},"publisher":{"@type":"Organization","name":"Я знаю твой возраст","url":"https://test-vozrast.github.io/","logo":"https://test-vozrast.github.io/favicon.svg"}}
+		</script>
+	</head>
+	<body>
+		<header class="top">
+			<a class="logo" href="/">
+				<svg width="28" height="28" aria-hidden="true"><use href="/favicon.svg#i" /></svg>Я знаю твой возраст
+			</a>
+			<button id="th" class="ic" aria-label="Сменить тему" title="Тема">◐</button>
+		</header>
+		<main>
+			<article class="wrap text page">
+				<h1>О сайте "Я знаю твой возраст" - test-vozrast.github.io</h1>
+				<p class="byline">Автор и редактор: <span class="ph">test-vozrast.github.io</span> · обновлено 29 ноября 2026</p>
+				<p>
+					«Я знаю твой возраст» — небольшой независимый проект с одной идеей: по воспоминаниям о детстве можно довольно точно прикинуть, в каком году человек родился. Это <a href="/">Тест, который определяет возраст по играм, музыке, фильмам из детства</a>, в котором не нужно
+					ничего вводить, кроме ответов на вопросы про мультфильмы, игры, технику, музыку и школьный быт.
+				</p>
+				<h2>Кто делает сайт</h2>
+				<p>
+					Проект ведёт один автор, <span class="ph">test-vozrast.github.io</span>. Рекламодателей, спонсоров и инвесторов у сайта нет, поэтому вопросы и результаты никто не заказывает и не подгоняет. Сайт не связан с оригинальной игрой I
+					Know Your Age и её владельцами.
+				</p>
+				<h2>Как устроен алгоритм</h2>
+				<p>
+					В основе байесовская модель. Она одновременно держит в уме все возрасты от 6 до 85 лет и 64 типа интересов и привычек, например «любит ретро» или «следит за новинками». После каждого ответа вероятности пересчитываются, а
+					следующий вопрос выбирается так, чтобы сильнее всего сузить диапазон. Нейросеть мы не обучали, ваши ответы ни на какие модели не отправляются.
+				</p>
+				<h2>Откуда берутся вопросы и даты</h2>
+				<p>
+					В базе около двухсот вопросов. У каждого есть год появления в России и возрастное окно: в каком возрасте человек мог это застать. Годы автор сверял по открытым источникам, а окна расставил вручную, исходя из личного
+					опыта и того, как эти вещи входили в быт. Если вы нашли неточность, напишите, мы исправим вопрос.
+				</p>
+				<h2>Как проверяется качество</h2>
+				<p>
+					Новые вопросы и правки алгоритма автор прогоняет на смоделированных прохождениях: виртуальные «люди» известного возраста отвечают с ошибками и случайными промахами, а мы смотрим, насколько точно игра их угадывает.
+					Вопросы, которые в таких проверках ухудшают результат, из теста убираются. На смоделированных ответах средняя ошибка составляет около двух лет, на живых людях точность зависит от честности ответов и может быть ниже.
+				</p>
+				<h2>Чем тест не является</h2>
+				<p>
+					Это развлечение и повод вспомнить детство. Результат оценивает культурный багаж, а не дату рождения в паспорте, поэтому его нельзя использовать, чтобы подтвердить возраст или получить доступ к товарам и услугам с
+					возрастными ограничениями.
+				</p>
+				<h2>Исправление ошибок</h2>
+				<p>Если вопрос устарел, год указан неверно или формулировка сбивает с толку, это можно сообщить через страницу контактов. Исправления вносятся по мере возможности, а дата последнего обновления указана на каждой странице.</p>
+			</article>
+		</main>
+		<footer class="foot">
+			<p><a href="/o-sayte/">О сайте</a> · <a href="/kontakty/">Контакты</a> · <a href="/politika-konfidencialnosti/">Конфиденциальность</a> · <a href="/usloviya-ispolzovaniya/">Условия</a></p>
+			<p>© 2026 Я знаю твой возраст. Развлекательный проект, не связан с оригинальной игрой I Know Your Age.</p>
+		</footer>
+		<script>
+			document.getElementById("th").onclick=function(){var t=document.documentElement.dataset.theme=="dark"?"light":"dark";document.documentElement.dataset.theme=t;try{localStorage.setItem("va_theme",t)}catch(e){}}
+		</script>
+	</body>
+</html>
