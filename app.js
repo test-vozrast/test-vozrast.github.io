@@ -21,7 +21,6 @@ var K=[
 ["Олимпиада-80 и Мишка","Улетающий Мишка на закрытии и слёзы всей страны",1980,5,60,"w"],
 ["Карманная «Электроника. Ну, погоди!»","Волк ловит яйца в корзину, 4 курицы и тревога",1985,7,16,"g"],
 ["Кубик Рубика","Собирали всем классом, а кто-то переклеивал наклейки",1982,9,25,"g"],
-["Видеосалон","Комната с телевизором и боевик за рубль",1988,10,30,"w"],
 ["«Рабыня Изаура»","Первый бразильский сериал, улицы опустели",1988,14,70,"w"],
 ["«Ласковый май»","«Белые розы» и Юра Шатунов из каждого окна",1989,11,22,"h"],
 ["Брейк-данс на картонке","Мельницы и вертушки во дворе под магнитофон",1986,12,20,"d"],
@@ -100,11 +99,8 @@ var K=[
 ["«Бумер»","Четыре друга и чёрная BMW",2003,14,40,"w"],
 ["«Король и Шут»","Горшок, Князь и «Лесник»",2001,12,28,"h"],
 ["«Реальные пацаны»","Колян из Перми и его друзья",2010,13,35,"w"],
-["Скриптонит","«Вечеринка» и «Положение»",2016,13,25,"h"],
-["Время и Стекло","«Имя 505» и «Песня 404»",2015,12,24,"h"],
 ["Fortnite","Королевская битва со строительством и танцами",2018,9,20,"g"],
 ["Clash Royale","Башни, эмодзи короля и карточки",2016,9,20,"g"],
-["Miyagi и Эндшпиль «Captain»","Кальянный рэп из каждой машины",2017,12,25,"h"],
 ["«Игра в кальмара»","Зелёные костюмы и «Тише едешь»",2021,12,35,"w"],
 ["Танцы из TikTok","Двадцать секунд хореографии под один трек",2020,10,25,"t"],
 ["Дубайский шоколад","Плитка с хрустящей начинкой и пистой",2025,16,40,"d"],
@@ -140,6 +136,8 @@ var K=[
 ["Моргенштерн","Клипы, баттлы и школьники в трендах",2020,11,26,"h"],
 ["Выборы 1996 года: «Голосуй или проиграешь»","Лозунг на каждой афише и ролик по телевизору",1996,7,90,"d",1,1],
 ["Прощание с Брежневым","Траур по телевизору в ноябре 1982 года",1982,6,90,"d",1,1],
+["«Gangnam Style»","Конь-танец Psy на каждой дискотеке и в каждом дворе",2012,9,35,"h"],
+["«Despacito»","Песня, которую слышали из каждого окна и такси",2017,10,40,"h"],
 ["Слово «сигма»","Одиночка, «на своей волне»",2023,9,18,"d"],
 ["«Улица Сезам»","Большая Птица и Кряк в детской передаче на ОРТ",1996,4,9,"w"],
 ["«Чип и Дейл спешат на помощь»","Два бурундука-детектива, Гайка и Рокфор",1994,5,12,"w"],
@@ -166,16 +164,16 @@ var K=[
 ["Электронный дневник","Оценки в телефоне, и родители видят всё сразу",2015,7,17,"t"]];
 var P=[
 [1990,"Твой первый мобильный телефон?",[["Кнопочный «кирпич» вроде Nokia или Siemens",1975,1994],["Раскладушка или слайдер с цветным экраном",1988,2000],["Сразу смартфон",1998,2012]]],
-[2000,"Как ты слушал(а) музыку в 14 лет?",[["Пластинки и бобины",1935,1965],["Кассеты",1962,1985],["CD и MP3-диски",1980,1993],["MP3-плеер и блютуз с телефона",1988,1999],["ВКонтакте и стриминг",1996,2012]]],
+[2000,"Как ты слушал(а) музыку в 14 лет?",[["Пластинки и бобины",1935,1965],["Кассеты",1962,1990],["CD и MP3-диски",1980,1993],["MP3-плеер и блютуз с телефона",1988,1999],["ВКонтакте и стриминг",1996,2012]]],
 [2000,"Как ты заканчивал(а) школу?",[["Выпускные и вступительные в вуз",1935,1990],["Сдавал(а) ЕГЭ",1989,2008],["Ещё учусь",2006,2021]]],
 [1990,"Откуда ты брал(а) фильмы в 15 лет?",[["Кинотеатр и телевизор",1935,1976],["Видеопрокат и кассеты",1970,1988],["DVD и диски с рынка",1985,1996],["Торренты и рутрекер",1990,2003],["Онлайн-кинотеатры и стриминг",2000,2012]]],
 [1990,"Какие деньги ты помнишь из раннего детства?",[["Советские рубли и копейки",1935,1987],["Рубли с кучей нулей",1983,1993],["Современные рубли",1992,2020]]],
 [2000,"Как вы договаривались о встрече в 13 лет?",[["Звонил(а) на домашний телефон",1935,1992],["СМС и аська",1988,2000],["ВК, WhatsApp, Телеграм",1996,2012]]],
-[1980,"Сколько каналов ловил телевизор в твоём детстве?",[["Один–три",1935,1984],["Около десяти эфирных",1978,1996],["Кабельное, десятки каналов",1990,2008],["Телевизор почти не смотрел(а), всё в интернете",2002,2021]]],
+[1980,"Сколько каналов ловил телевизор в твоём детстве?",[["Один–три",1935,1992],["Около десяти эфирных",1978,2000],["Кабельное, десятки каналов",1990,2008],["Телевизор почти не смотрел(а), всё в интернете",2002,2021]]],
 [1980,"Какими были твои детские фотографии?",[["Чёрно-белые в альбоме",1930,1978],["Цветные, напечатанные в фотоателье",1970,1998],["Цифровые, в компьютере или телефоне",1990,2021]]],
-[1990,"Первая игровая приставка?",[["Игровые автоматы и «Электроника»",1935,1975],["Денди или Сега",1968,1988],["PlayStation 1 или 2",1980,1994],["PSP, Xbox 360, Wii",1988,2000],["Планшет, PS4/PS5, Switch",1998,2018]]],
+[1990,"Первая игровая приставка?",[["Игровые автоматы и «Электроника»",1935,1975],["Денди или Сега",1968,1992],["PlayStation 1 или 2",1980,1994],["PSP, Xbox 360, Wii",1988,2000],["Планшет, PS4/PS5, Switch",1998,2018]]],
 [2010,"Какая соцсеть была главной в 15 лет?",[["Соцсетей ещё не было",1930,1992],["ВКонтакте и Одноклассники",1988,1999],["Instagram и ВК",1996,2003],["TikTok и Telegram",2003,2018]]],
-[2000,"Когда ты впервые вышел(ла) в интернет?",[["Взрослым, на работе",1930,1978],["В клубе или интернет-кафе",1974,1990],["Дома по модему или ADSL",1980,1995],["С телефона, не помню",1996,2021]]],
+[2000,"Когда ты впервые вышел(ла) в интернет?",[["Взрослым, на работе",1930,1978],["В клубе или интернет-кафе",1974,1992],["Дома по модему или ADSL",1980,1995],["С телефона, не помню",1996,2021]]],
 [1980,"Школьная форма в начальных классах?",[["Советская: коричневое платье, синий костюм",1930,1985],["Ходили кто в чём",1982,2006],["Форма от школы",2000,2018]]],
 [2000,"Откуда ты брал(а) информацию для доклада?",[["Библиотека и энциклопедии",1930,1990],["Рефераты, Яндекс, Википедия",1988,2005],["YouTube и нейросети",2002,2021]]],
 [1980,"Тебя принимали в пионеры?",[["Да, красный галстук",1930,1974],["Только октябрёнком",1972,1979],["Нет, уже не застал(а)",1979,2025]]],
@@ -186,7 +184,7 @@ var P=[
 [2000,"Какие компьютеры стояли в школьном кабинете информатики?",[["Советские: «Корвет», «Ямаха» и БК",1950,1980],["Старенькие под Windows 95 или 98",1976,1993],["Windows XP",1986,2003],["Современные ноутбуки и планшеты",1998,2021]]],
 [2000,"Как ты находил(а) дорогу в незнакомом месте?",[["Бумажная карта и расспросы прохожих",1935,1992],["Распечатка с Яндекс.Карт или Google Maps",1978,1998],["Навигатор в телефоне",1992,2021]]],
 [1990,"Какая Windows стояла на первом компьютере?",[["MS-DOS или Windows 3.1",1950,1982],["Windows 95 или 98",1976,1992],["Windows XP",1982,2001],["Windows 7 или 10",1996,2016],["Mac, планшет или Chromebook",2003,2020]]],
-[2000,"Чем ты фотографировал(а) на каникулах?",[["Плёночным фотоаппаратом или «мыльницей»",1935,1992],["Цифровым фотоаппаратом",1982,2000],["Только телефоном",1996,2021]]],
+[2000,"Чем снимали семейные праздники и каникулы, когда ты был(а) ребёнком?",[["Плёночный фотоаппарат или «мыльница»",1935,1993],["Цифровой фотоаппарат",1988,2005],["Просто телефон",1998,2021]]],
 [1990,"Какой телефон стоял дома, когда ты был(а) маленьким(ой)?",[["Дисковый, с трубкой на проводе",1935,1990],["Кнопочный стационарный",1982,1998],["Домашнего почти не было, звонили с мобильного",1996,2021]]],
 [2000,"Чем занимались на школьной перемене?",[["Играли в коридоре и во дворе: карточки, резинки, догонялки",1935,1990],["Играли в «Змейку» на кнопочных телефонах",1988,1998],["Сидели в смартфонах",1998,2021]]]];
 var Z=[
@@ -214,10 +212,11 @@ function unk(y,hi,a2,b){var lo=y-a2-1,d=b<lo?lo-b:b>hi?b-hi:0;if(!d)return .12;v
 function mu(ty,pf,tr){var on=(pf>>tr)&1,re=(pf>>5)&1;return ty=="a"?(on?1.25:.85):ty=="c"?(on?1.4:.9)*(re?1.6:.9):ty=="u"?(on?.5:1.3)*(re?.6:1.2):1}
 function opt(t,ty,L,tr){var M=new Float64Array(NP);for(var p=0;p<NP;p++)M[p]=tr>=0?mu(ty,p,tr):1;return{t:t,ty:ty,L:L,M:M}}
 var Q=[];
-K.forEach(function(k){var y=k[2],a=k[3],b=k[4],pe=Math.max(1,Math.min(k[6]||4,NOW-y)),ev=k[7],hi=y+pe-a+1,tr="gwhdt".indexOf(k[5]),o=[opt(ev?"Помню, это было на моих глазах":"Помню, это моё детство или юность","a",mk(function(x){return lk(y-b-1,hi,1,x)}),tr)];
-if(y-b-2>=1944)o.push(opt("Помню, но тогда уже был(а) взрослым(ой)","b",mk(function(x){return lk(1930,y-b-2,.8,x)}),tr));
-o.push(opt(ev?"Знаю по рассказам и учебникам":"Слышал(а), но не застал(а)","c",mk(function(x){return lk(hi,2030,.6,x)}),tr));
-o.push(opt("Вообще не знаю","u",mk(function(x){return unk(y,hi,b,x)}),tr));Q.push({e:dec(y),h:k[0],d:k[1],k:1,y:y,a:a,b:b,lg:pe>=10,o:o})});
+var YE=20,LA="Это было в моём детстве или юности (примерно до 20 лет)",LB="Появилось, когда я уже был(а) взрослым(ой), но я об этом знаю",LC="Знаю, но это было до меня или я был(а) слишком мал(а)";
+K.forEach(function(k){var y=k[2],a=k[3],b=k[4],c=k[5],pe=Math.max(1,Math.min(k[6]||4,NOW-y)),ev=k[7],amb=!ev&&"whd".indexOf(c)>=0&&b>=22,ae=amb?Math.min(a,8):a,hi=y+pe-ae+1,tr="gwhdt".indexOf(c),ye=Math.min(b,YE),bb=b+12,o;
+if(ev)o=[opt("Помню, это было на моих глазах","a",mk(function(x){return lk(y-b-1,hi,1,x)}),tr),opt("Знаю по рассказам и учебникам","c",mk(function(x){return lk(hi,2030,.6,x)}),tr),opt("Вообще не знаю","u",mk(function(x){return unk(y,hi,b,x)}),tr)];
+else o=[opt(LA,"a",mk(function(x){return lk(y-ye-1,hi,amb?.85:1,x)}),tr),opt(LB,"b",mk(function(x){return lk(y-bb-1,y-YE+1,.85,x)}),tr),opt(LC,"c",mk(function(x){return lk(hi,2030,.6,x)}),tr),opt("Вообще не знаю","u",mk(function(x){return unk(y,hi,bb,x)}),tr)];
+Q.push({e:dec(y),h:k[0],d:k[1],k:1,y:y,a:a,b:b,ae:ae,ev:ev,lg:pe>=10,o:o})});
 P.forEach(function(p){Q.push({e:p[0],h:p[1],d:"",p:1,o:p[2].map(function(r){return opt(r[0],"p",mk(function(x){return lk(r[1],r[2],1,x)}),-1)})})});
 Z.forEach(function(z){var y=z[3],a=z[4],b=z[5],o=[opt(z[1],"z",mk(function(x){return lk(y-b-1,y-a+1,1,x)}),-1)];
 z[2].forEach(function(w){o.push(opt(w,"z",mk(function(x){return lk(y-a+1,2030,.55,x)}),-1))});
@@ -238,7 +237,7 @@ function pw(a){return a<13?.5:a<17?.9:a<25?1.3:a<45?1.6:a<60?1:.5}
 function reset(m){mode=m;post=new Float64Array(N*NP);var t=0,i,p,b;for(i=0;i<N;i++)for(p=0;p<NP;p++){var w=pw(AG+i);for(b=0;b<6;b++)w*=((p>>b)&1)?PT[b]:1-PT[b];post[i*NP+p]=w;t+=w}for(i=0;i<post.length;i++)post[i]/=t;base=raw().cr;used={};step=0;ans=[];total=m=="q"?10:m=="w"?24:35}
 function pick(){var e=1970+10*Math.floor(step/4),pool=Q.filter(function(q){return!used[q.h]&&(mode!="w"||q.e==e)}),l=pool.map(function(q){return[Math.max(gain(q),1e-6)*Math.exp(-1.2*(seen[q.h]||0))*(.75+.5*Math.random()),q]}).sort(function(a,b){return b[0]-a[0]}),k=step<3?14:step<8?5:3,t=l.slice(0,k),s=0,r,i;t.forEach(function(x){x[0]=Math.pow(x[0],step<3?.5:1.5);s+=x[0]});r=Math.random()*s;for(i=0;i<t.length;i++){r-=t[i][0];if(r<=0)return t[i][1]}return t[0][1]}
 function start(){history.replaceState(null,"",L);reset("c");meter(null);
-scr.innerHTML='<p class="q">Выбери режим</p><button class="opt modes" data-m="c">Классика<small>14–35 вопросов, пока не станет ясно. Самый точный и рекомендуемый</small></button><button class="opt modes" data-m="q">Быстрый<small>10 самых сильных вопросов примерно за минуту, чтобы скинуть друзьям</small></button><button class="opt modes" data-m="w">6 эпох<small>24 вопроса: все десятилетия от 1970-х до 2020-х для полной диаграммы памяти</small></button>';
+scr.innerHTML='<p class="q">Выбери режим</p><div class="how"><b>Как отвечать</b><ul><li><b>Детство или юность</b>: вы застали это примерно до 20 лет, пусть даже смотрели вместе с родителями.</li><li><b>Уже взрослым</b>: это появилось, когда вам было больше 20, и вы об этом знаете, даже если сами не играли и не смотрели.</li><li><b>До меня</b>: это было до вашего рождения или вы были слишком малы.</li><li><b>Вообще не знаю</b>: впервые слышите.</li></ul></div><button class="opt modes" data-m="c">Классика<small>14–35 вопросов, пока не станет ясно. Самый точный и рекомендуемый</small></button><button class="opt modes" data-m="q">Быстрый<small>10 самых сильных вопросов примерно за минуту, чтобы скинуть друзьям</small></button><button class="opt modes" data-m="w">6 эпох<small>24 вопроса: все десятилетия от 1970-х до 2020-х для полной диаграммы памяти</small></button>';
 scr.querySelectorAll("[data-m]").forEach(function(b){b.onclick=function(){reset(b.dataset.m);ask()}})}
 function ask(){var done=step>=total||(mode=="c"&&step>=14&&sum().c>=85&&(function(r){return r.hi-r.lo<=9})(raw()));if(done)return reveal();var q=pick();used[q.h]=1;seen[q.h]=(seen[q.h]||0)+1;ss("va_seen",seen);meter(step+1);
 var live=raw(),h='<div class="prog"><b style="width:'+(mode=="c"?Math.min(100,step/20*100):step/total*100)+'%"></b></div>'+(step>=4?'<p class="chip">Коридор сужается: '+live.lo+"–"+live.hi+" лет</p>":"")+(mode=="w"?'<p class="chip">Эпоха: '+q.e+'-е</p>':'')+'<p class="q">'+q.h+'</p>'+(q.d?'<p>'+q.d+'</p>':''),idx=q.o.map(function(o,i){return i});
@@ -264,7 +263,7 @@ function info(age,real,hit){var b=NOW-age,d=dsl(b),mm=mem(d.m).slice(0,3);if(mm.
 var diff=real?Math.abs(real-S.age):0;
 return{b:b,d:d,g:gen(b),ok:!!(hit||(real&&!diff)),miss:diff,nost:mm.length>1?"А помнишь, как это было: "+jn(mm)+".":"",
 rows:[2020,2010,2000,1990,1980,1970].map(function(x){var A=ans.filter(function(a){return a.q.k&&!a.q.lg&&a.q.e==x&&a.i>=0}),n=mem(x);return{x:x,e:n.slice(0,2),n:n.length,t:A.length,m:x==d.m,o:x+9<b}})}}
-function card(age,real,hit){var I=info(age,real,hit),c=S?S.c:0,h='<div class="rc"><div class="rc-h"><span>test-vozrast.github.io</span><span>Твои слои памяти</span></div><div class="rc-top">';
+function card(age,real,hit){var I=info(age,real,hit),c=S?S.c:0,h='<div class="rc"><div class="rc-h"><span>Твои слои памяти</span></div><div class="rc-top">';
 if(I.ok)h+='<div class="stamp ok">В ЯБЛОЧКО!</div>';else if(I.miss)h+='<div class="stamp miss">Промах на '+I.miss+' '+yr(I.miss)+'</div>';
 h+='<div class="rc-age"><small>'+(real?"Тебе":"Скорее всего, тебе")+'</small><b>'+age+'</b><small>'+yr(age)+'</small></div>';
 if(S)h+='<div class="rc-c"><svg class="ring" viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="none" stroke="var(--card)" stroke-width="9"/><circle cx="40" cy="40" r="34" fill="none" stroke="var(--g)" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+(c*2.136)+' 213.6" transform="rotate(-90 40 40)"/><text x="40" y="46" text-anchor="middle" font-size="17" font-weight="800" fill="currentColor">'+c+'%</text></svg><small>уверенность</small></div>';
@@ -279,11 +278,12 @@ h+='<div class="share"><a class="btn" target="_blank" rel="noopener" href="https
 scr.innerHTML=h;
 $("#cp").onclick=function(){var z=this,l=L+"#r="+age;(navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(function(){z.textContent="Ссылка скопирована"},function(){prompt("Скопируйте ссылку:",l)})};
 $("#dl").onclick=function(){png(age,I,real)};$("#again").onclick=function(){S=null;start()}}
-function png(age,I,real){var W=900,Hh=1180,c=document.createElement("canvas");c.width=W;c.height=Hh;var x=c.getContext("2d"),cs=getComputedStyle(document.documentElement),g=function(n){return cs.getPropertyValue(n).trim()},F="Trebuchet MS,Segoe UI,sans-serif";
+function lines(m,s,mw){var wd=s.split(" "),ln="",n=1,i,t;for(i=0;i<wd.length;i++){t=ln+wd[i]+" ";if(m.measureText(t).width>mw&&ln){n++;ln=wd[i]+" "}else ln=t}return Math.min(n,8)}
+function png(age,I,real){var W=900,tx=(I.nost?I.nost+" ":"")+NS[I.d.m],mc=document.createElement("canvas").getContext("2d");mc.font="400 30px Trebuchet MS,Segoe UI,sans-serif";var BH=Math.max(180,lines(mc,tx,690)*46+70),Hh=800+BH+150,c=document.createElement("canvas");c.width=W;c.height=Hh;var x=c.getContext("2d"),cs=getComputedStyle(document.documentElement),g=function(n){return cs.getPropertyValue(n).trim()},F="Trebuchet MS,Segoe UI,sans-serif";
 function T(s,px,py,sz,col,w,al){x.font=(w||400)+" "+sz+"px "+F;x.fillStyle=col;x.textAlign=al||"left";x.fillText(s,px,py);x.textAlign="left"}
 function R(px,py,w,h,r,fill,st,lw){x.beginPath();x.moveTo(px+r,py);x.arcTo(px+w,py,px+w,py+h,r);x.arcTo(px+w,py+h,px,py+h,r);x.arcTo(px,py+h,px,py,r);x.arcTo(px,py,px+w,py,r);x.closePath();if(fill){x.fillStyle=fill;x.fill()}if(st){x.strokeStyle=st;x.lineWidth=lw||3;x.stroke()}}
 function wrap(s,px,py,mw,sz,lh,col,mx){x.font="400 "+sz+"px "+F;var wd=s.split(" "),ln="",n=0,i,t;for(i=0;i<wd.length;i++){t=ln+wd[i]+" ";if(x.measureText(t).width>mw&&ln){if(n==mx-1){ln=ln.trim()+"…";break}T(ln,px,py,sz,col);n++;py+=lh;ln=wd[i]+" "}else ln=t}T(ln.trim(),px,py,sz,col)}
-x.fillStyle=g("--bg");x.fillRect(0,0,W,Hh);R(40,40,820,1100,22,g("--card"),g("--ln"),5);
+x.fillStyle=g("--bg");x.fillRect(0,0,W,Hh);R(40,40,820,Hh-80,22,g("--card"),g("--ln"),5);
 var gr=x.createLinearGradient(40,0,860,0);gr.addColorStop(0,g("--g"));gr.addColorStop(1,g("--o"));R(40,40,820,80,22,gr);x.fillStyle=gr;x.fillRect(40,90,820,30);
 var hc=document.documentElement.dataset.theme=="dark"?"#110f1f":"#fff";T("test-vozrast.github.io",70,92,30,hc,700);T("Твои слои памяти",830,92,26,hc,700,"right");
 x.fillStyle=g("--mut");for(var a=0;a<5;a++)for(var b=0;b<10;b++){x.globalAlpha=.18;x.beginPath();x.arc(80+b*74,150+a*40,2,0,6.3);x.fill()}x.globalAlpha=1;
@@ -293,28 +293,18 @@ R(80,380,520,56,28,g("--bg"),g("--ln"),3);T(I.g,110,418,30,g("--ink"),700);
 T(TT[I.d.m],80,500,42,g("--o"),800);
 if(S){R(80,540,740,22,11,g("--bg"),g("--ln"),3);var l=(S.lo-AG)/(N-1)*736,w=Math.max(14,(S.hi-S.lo)/(N-1)*736);R(82+l,542,w,18,9,g("--g"));x.fillStyle=g("--o");x.fillRect(80+(S.age-AG)/(N-1)*736,532,8,42);T("6",80,600,22,g("--mut"));T("вероятнее всего от "+S.lo+" до "+S.hi,450,600,24,g("--ink"),400,"center");T("85",820,600,22,g("--mut"),400,"right")}
 T("Детство прошло в "+I.d.s.map(function(v){return v+"-е"}).join(" и "),80,690,32,g("--ink"),700);
-var y=720;R(70,y,760,330,16,g("--bg"));x.fillStyle=g("--o");x.fillRect(70,y,10,330);wrap((I.nost?I.nost+" ":"")+NS[I.d.m],104,y+56,690,28,42,g("--ink"),7);
-T("Режим: "+MN[mode]+"  ·  вопросов: "+ans.length,80,1090,24,g("--mut"));
-if(I.ok||I.miss){x.save();x.translate(I.ok?640:620,140);x.rotate(I.ok?.14:.1);R(I.ok?-150:-200,-34,I.ok?300:400,68,12,g("--card"),g("--p"),5);T(I.ok?"В ЯБЛОЧКО!":"Промах на "+I.miss+" "+yr(I.miss),0,I.ok?12:10,I.ok?38:32,g("--p"),800,"center");x.restore()}
-T("test-vozrast.github.io",830,1090,24,g("--mut"),400,"right");
+var y=720;R(70,y,760,BH,16,g("--bg"));x.fillStyle=g("--o");x.fillRect(70,y,10,BH);wrap(tx,104,y+60,690,30,46,g("--ink"),8);
+T("Режим: "+MN[mode]+"  ·  вопросов: "+ans.length,80,Hh-90,24,g("--mut"));
+if(I.ok||I.miss){x.save();x.translate(I.ok?610:600,158);x.rotate(I.ok?.14:.1);R(I.ok?-150:-200,-34,I.ok?300:400,68,12,g("--card"),g("--p"),5);T(I.ok?"В ЯБЛОЧКО!":"Промах на "+I.miss+" "+yr(I.miss),0,I.ok?12:10,I.ok?38:32,g("--p"),800,"center");x.restore()}
+T("test-vozrast.github.io",830,Hh-90,24,g("--mut"),400,"right");
 var a2=document.createElement("a");a2.href=c.toDataURL("image/png");a2.download="moy-vozrast.png";a2.click()}
+function pl(n,a,b,c){var m=n%100,k=n%10;return m>10&&m<15?c:k==1?a:k>1&&k<5?b:c}
 function stats(){var s=$("#stats"),st=sg("va_stats",{n:0,sum:0,y:0,no:0,h:[]});if(!s)return;if(!st.n){s.innerHTML="<p>Пока пусто. Пройдите тест, и здесь появится ваша статистика.</p>";return}
 var g=[["до 17",0,17],["18–29",18,29],["30–44",30,44],["45–59",45,59],["60+",60,200]],m=1,c=g.map(function(x){var n=st.h.filter(function(v){return v>=x[1]&&v<=x[2]}).length;m=Math.max(m,n);return n}),t=st.y+st.no,
-h='<div class="nums"><div><strong>'+st.n+'</strong>прохождений</div><div><strong>'+Math.round(st.sum/st.n)+'</strong>средний результат</div><div><strong>'+(t?Math.round(st.y/t*100)+"%":"—")+'</strong>игра угадала</div><div><strong>'+st.h[st.h.length-1]+'</strong>последний</div></div>';
+h='<div class="nums"><div><strong>'+st.n+'</strong>'+pl(st.n,"прохождение","прохождения","прохождений")+'</div><div><strong>'+Math.round(st.sum/st.n)+'</strong>средний результат</div><div><strong>'+(t?Math.round(st.y/t*100)+"%":"—")+'</strong>игра угадала</div><div><strong>'+st.h[st.h.length-1]+'</strong>последний</div></div>';
 g.forEach(function(x,k){h+='<div class="row"><span>'+x[0]+'</span><b style="width:'+(c[k]/m*70)+'%"></b><span>'+c[k]+'</span></div>'});
 h+='<button class="opt skip" id="rs">Сбросить статистику</button>';s.innerHTML=h;$("#rs").onclick=function(){if(confirm("Удалить статистику?")){ss("va_stats",{n:0,sum:0,y:0,no:0,h:[]});stats()}}}
 var m=location.hash.match(/^#r=(\d{1,2})$/);
 if(m&&+m[1]>=5){S=null;reset("c");meter(null);scr.innerHTML='<div class="cen"><p>Результат друга</p><div class="big">'+(+m[1])+'</div><p>Сколько лет тебе?</p></div><button class="btn" id="go">Пройти тест самому</button>';$("#go").onclick=start}else start();
 stats();
 })();
-(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||
-[]).push(arguments)};
-m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)
-[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym")
-ym(114761225, "init", {
-id:114761225,
-clickmap:true,
-trackLinks:true,
-accurateTrackBounce:true
-});
